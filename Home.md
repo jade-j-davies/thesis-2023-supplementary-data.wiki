@@ -33,4 +33,6 @@ Genes were identified as differentially expressed using using edgeR with TMM nor
 
 
 **Metabolites_Bw_Bt.csv**
+
+
 Table showing relative abundance of metabolites identified via untargeted LC-MS in positive ion mode in endometabolome of B. wadsworthia mono-culture, B. thetaiotaomicron mono-cultures and co-culture at 8 h post-inoculation.
