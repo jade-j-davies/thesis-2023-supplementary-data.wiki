@@ -28,3 +28,9 @@ Table showing the differentially expressed genes in B. thetaiotaomicron (QI0072)
 Gene class, subsystem and annotation was assigned via BV-BRC genome annotation. 
 Table shows logFC, logCPM, p value, FDR value and TMM-normalised read counts for each technical replicate for each gene. 
 Genes were identified as differentially expressed using using edgeR with TMM normalisation as part of the Trinity RNASeq package, with a P value cut-off of 0.01 and a log2FC of 1 equating to a 2-fold change in gene expression.
+
+
+
+
+**Metabolites_Bw_Bt.csv**
+Table showing relative abundance of metabolites identified via untargeted LC-MS in positive ion mode in endometabolome of B. wadsworthia mono-culture, B. thetaiotaomicron mono-cultures and co-culture at 8 h post-inoculation.
