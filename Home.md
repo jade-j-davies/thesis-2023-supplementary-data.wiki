@@ -1,5 +1,10 @@
 # **Supplementary data for PhD thesis 2023 - Jade Davies**
 
+## Chapter 4
+
+**Metabolites_Bw_Ef_Bt_6h.csv**
+
+Table showing relative abundance of metabolites identified via untargeted LC-MS in positive ion mode in culture supernatant at 6 h post-inoculation from B. wadsworthia mono-culture (Bilo), Ef-Bt culture (Ef_Bt), and B. wadsworthia with Ef-Bt culture (Bw_Ef_Bt). 
 
 
 ## Chapter 5
