@@ -41,4 +41,6 @@ Table showing relative abundance of metabolites identified via untargeted LC-MS 
 
 ## Chapter 6
 
+**Absolute_Abundance_Microbiota_Composition.xlsx**
 
+Table showing the microbiota composition in all samples obtained from in vitro complex gut microbiota model experiments where B. wadsworthia was supplemented alone (Bw), together with Bt strain 1 (Bw + Bt) or with the E. faecium and B. thetaiotaomicron enrichment (Bw + Ef-Bt). The data shown is the absolute abundance (cells/mL of culture), determined by multiplying the relative abundance (metaphlan output) as a proportion by the total cell counts determined in the samples via flow cytometry. 
