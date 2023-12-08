@@ -22,6 +22,11 @@ Graph showing culture pH of B. wadsworthia mono-cultures and B. wadsworthia cult
 Graph showing culture pH of B. wadsworthia mono-cultures and B. wadsworthia co-cultured with B. thetaiotaomicron strains 1, 2 and 3 at 8 hours post-inoculation. Each data-point represents a technical culture replicate (n=3). Line at mean, error bars = SD. 
 
 
+**Enterococcus_faecium_QI0436.fasta**
+**Enterococcus_faecium_FI09198.fasta**
+**Enterococcus_faecium_FI09347.fasta**
+
+Assembled genomes of E. faecium strains QI0436, FI 09198 and FI 09347 in FASTA format.
 
 ## Chapter 5
 
