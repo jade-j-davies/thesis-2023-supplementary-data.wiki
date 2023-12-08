@@ -7,6 +7,22 @@
 Table showing relative abundance of metabolites identified via untargeted LC-MS in positive ion mode in culture supernatant at 6 h post-inoculation from B. wadsworthia mono-culture (Bilo), Ef-Bt culture (Ef_Bt), and B. wadsworthia with Ef-Bt culture (Bw_Ef_Bt). 
 
 
+**pH_Bw_with_EfBt_enrichment.jpg**
+
+Graph showing culture pH of B. wadsworthia mono-cultures, Ef-Bt cultures and B. wadsworthia cultured with Ef-Bt at selected time-points. Each data-point represents a technical culture replicate (n=3). Line at mean, error bars = SD. 
+
+
+**pH_Bw_with_Bt_supernatants.jpg**
+
+Graph showing culture pH of B. wadsworthia mono-cultures and B. wadsworthia cultured with cell-free supernatant from B. thetaiotaomicron strains 1, 2 and 3 at 8 hours post-inoculation. Each data-point represents a technical culture replicate (n=3). Line at mean, error bars = SD. 
+
+
+**pH_Bw_with_Bt_cells.jpg**
+
+Graph showing culture pH of B. wadsworthia mono-cultures and B. wadsworthia co-cultured with B. thetaiotaomicron strains 1, 2 and 3 at 8 hours post-inoculation. Each data-point represents a technical culture replicate (n=3). Line at mean, error bars = SD. 
+
+
+
 ## Chapter 5
 
 **B_wadsworthia_DEGs.csv**
