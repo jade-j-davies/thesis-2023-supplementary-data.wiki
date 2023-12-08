@@ -23,10 +23,19 @@ Graph showing culture pH of B. wadsworthia mono-cultures and B. wadsworthia co-c
 
 
 **Enterococcus_faecium_QI0436.fasta**
+
+
 **Enterococcus_faecium_FI09198.fasta**
+
+
 **Enterococcus_faecium_FI09347.fasta**
 
 Assembled genomes of E. faecium strains QI0436, FI 09198 and FI 09347 in FASTA format.
+
+
+
+
+
 
 ## Chapter 5
 
