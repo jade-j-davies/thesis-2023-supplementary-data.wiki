@@ -34,6 +34,18 @@ Assembled genomes of E. faecium strains QI0436, FI 09198 and FI 09347 in FASTA f
 
 
 
+**Ef_QI0436.gb**
+
+
+**Ef_FI09198.gb**
+
+
+**Ef_FI09347.gb**
+
+Annotation files in genbank format of E. faecium strains QI0436, FI 09198 and FI 09347. Annotation was performed using BV-BRC.
+
+
+
 
 
 
